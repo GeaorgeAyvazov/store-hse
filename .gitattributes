@@ -1,0 +1,2 @@
+spark/**/*.sh text eol=lf
+spark_check/*.sh text eol=lf
